@@ -1,0 +1,394 @@
+{
+  "updated_at": "2026-12-30",
+  "stores": [
+    {
+      "name": "Uand 佐賀駅前店",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市駅前中央1丁目13-8 岡本アパート1F西",
+      "genres": [
+        "カフェ・スイーツ",
+        "焼き菓子"
+      ],
+      "recommended": [
+        "厚切りディアマンクッキー",
+        "カヌレ（紹介動画）"
+      ],
+      "hours": "月11:30〜21:30／火〜木・日11:30〜22:00／金・土11:30〜22:30",
+      "official_site": "https://uand.jp/",
+      "official_instagram": "https://www.instagram.com/uand_ekimae",
+      "verification_note": "公式で住所・店舗SNSを確認。営業時間は添付資料の値で、営業日は公式SNSで要確認。1円カヌレの企画は現行未確認。",
+      "source": "添付 saga_city_spots.xlsx・https://uand.jp/blogs/blog/calendar（2026-12-30ウェブ照合）",
+      "status": "要再調査",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "me time BREAD",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市高木町4-24",
+      "genres": [
+        "パン",
+        "カフェ・スイーツ"
+      ],
+      "recommended": [
+        "クロワッサン",
+        "季節のデニッシュ",
+        "レモンケーキ"
+      ],
+      "hours": "月・金〜日10:00〜16:00（売切次第終了）",
+      "closed": "火〜木",
+      "parking": "あり（3台との掲載）",
+      "official_instagram": "https://www.instagram.com/metimebread/",
+      "verification_note": "オンライン受取予約あり。",
+      "source": "添付 saga_city_spots.xlsx・https://tabelog.com/saga/A4101/A410101/41008378/（2026-12-30ウェブ照合）",
+      "status": "確認済み",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "need",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市兵庫南3丁目14-25",
+      "genres": [
+        "カフェ",
+        "パン",
+        "洋食"
+      ],
+      "recommended": [
+        "サンドイッチ",
+        "モーニングプレート",
+        "焼き菓子"
+      ],
+      "hours": "添付：月・水〜金9:00〜17:00／土日8:00〜17:00（L.O.16:30）",
+      "closed": "火",
+      "phone": "0952-97-8631",
+      "parking": "あり（第2駐車場あり）",
+      "official_site": "https://76pain.com/need/",
+      "official_instagram": "https://instagram.com/need_saga",
+      "verification_note": "さがすたいるでは8:00〜18:00と異なるため要確認。予約不可との掲載。",
+      "source": "添付 saga_city_spots.xlsx・https://saga-style.jp/shop/detail.php?id=3036（2026-12-30ウェブ照合）",
+      "status": "要再調査",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "アトリエKamin",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市大和町尼寺883-1",
+      "genres": [
+        "カフェ",
+        "カフェ・スイーツ",
+        "洋食"
+      ],
+      "recommended": [
+        "自家焙煎珈琲",
+        "珈琲蜜きなこ",
+        "スープカレー",
+        "ガトーショコラ"
+      ],
+      "hours": "水〜日11:30〜19:00（別掲載20:00まで）",
+      "closed": "月・火",
+      "phone": "0952-65-5772",
+      "parking": "8台（店舗前6台・向かい2台）",
+      "verification_note": "閉店時刻に情報差あり。",
+      "source": "添付 saga_city_spots.xlsx・https://saga-style.jp/shop/detail.php?id=2405 ; https://tabelog.com/saga/A4101/A410101/41006403/（2026-12-30ウェブ照合）",
+      "status": "要再調査",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "Boulangerie Durum（ブーランジュリ デュラム）",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市高木瀬西4丁目14-25",
+      "genres": [
+        "パン",
+        "カフェ・スイーツ"
+      ],
+      "recommended": [
+        "明太フランス",
+        "生ドーナツ",
+        "クロワッサン"
+      ],
+      "hours": "火〜金9:00〜18:00／土日祝7:00〜17:00（売切次第終了）",
+      "closed": "月（祝日は翌火）",
+      "phone": "0952-20-7075",
+      "parking": "8台／土日祝約20台（添付資料）",
+      "official_instagram": "https://www.instagram.com/boulangerie_durum/",
+      "verification_note": "2階イートインあり。パンシュクルの2号店。",
+      "source": "添付 saga_city_spots.xlsx・https://rebake.me/shops/saga/sagashi/1616 ; https://editors-saga.jp/editors/akikoeditors/20251202_2922.html（2026-12-30ウェブ照合）",
+      "status": "確認済み",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "クロモジ",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市三瀬村山中1713-2",
+      "genres": [
+        "カフェ"
+      ],
+      "recommended": [],
+      "hours": "月・金〜日11:30〜17:00",
+      "closed": "火〜木",
+      "parking": "あり（狭いとの掲載）",
+      "verification_note": "山間のカフェ。電話・具体的なメニューは未確認。",
+      "source": "添付 saga_city_spots.xlsx・https://tabelog.com/saga/A4101/A410101/41004119/ ; https://tabelog.com/saga/A4101/A410101/41004119/dtlratings/（2026-12-30ウェブ照合）",
+      "status": "要再調査",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "BUNGA VILLAGE",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市大和町大字久池井2592-1",
+      "genres": [
+        "パン",
+        "カフェ・スイーツ",
+        "洋食"
+      ],
+      "recommended": [
+        "自家挽きハンバーグ",
+        "黒毛和牛ビーフカレー",
+        "手作りケーキ",
+        "パン"
+      ],
+      "hours": "ショップ10:00〜20:00／カフェ 土日祝朝9:00〜11:00、昼11:00〜15:00、ティー15:00〜17:00、夜17:00〜21:00（L.O.20:00）",
+      "closed": "年中無休（臨休あり）",
+      "phone": "0952-37-8376",
+      "parking": "80台",
+      "official_site": "https://www.bunga.jp/contents/restaurant/cafe.html",
+      "official_instagram": "https://www.instagram.com/bunga__village/",
+      "verification_note": "住所・営業区分は佐賀市観光協会掲載（2026-07-08更新）を採用。添付住所2593-12と相違。",
+      "source": "添付 saga_city_spots.xlsx・https://sagabai.com/main/?cont=kanko&fid=775（2026-12-30ウェブ照合）",
+      "status": "確認済み",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "鳥菊",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市呉服元町3-20",
+      "genres": [
+        "焼き鳥",
+        "居酒屋"
+      ],
+      "recommended": [
+        "焼き鳥"
+      ],
+      "hours": "月〜土18:00〜23:30",
+      "closed": "日",
+      "phone": "0952-24-3041",
+      "verification_note": "佐賀市の飲食店情報とぐるなびで照合。",
+      "source": "添付 saga_city_spots.xlsx・https://www.sagashi-insyoku.com/restaurants/yakitori_torigiku ; https://r.gnavi.co.jp/m7xxgsff0000/（2026-12-30ウェブ照合）",
+      "status": "確認済み",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "中華ソバ ていく",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市兵庫南2丁目736 北側店舗1F",
+      "genres": [
+        "ラーメン"
+      ],
+      "recommended": [
+        "特製醤油らーめん",
+        "みつせ鶏と和出汁の中華そば"
+      ],
+      "hours": "火〜日11:00〜14:15（添付資料）",
+      "closed": "月",
+      "parking": "あり",
+      "verification_note": "住所を製粉会社紹介・食べログの掲載で補正。予約不可との掲載。",
+      "source": "添付 saga_city_spots.xlsx・https://riken-nosan.store/pages/teiku ; https://tabelog.com/saga/A4101/A410101/41008007/（2026-12-30ウェブ照合）",
+      "status": "要再調査",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "そばの芽料理とそばの店 木漏れ陽",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市富士町大字上合瀬453-1",
+      "genres": [
+        "そば",
+        "和食"
+      ],
+      "recommended": [
+        "北山そば",
+        "そばの芽サラダ",
+        "ガレット"
+      ],
+      "hours": "11:00〜17:00",
+      "closed": "水",
+      "phone": "0952-57-2873",
+      "official_site": "https://komorebi2002.com/",
+      "verification_note": "県観光サイトで住所・電話・営業時間確認。",
+      "source": "添付 saga_city_spots.xlsx・https://www.asobo-saga.jp/gourmets/search/detail/a5bf134a-acea-4aa6-8e4c-1ccd9e3a4d3c（2026-12-30ウェブ照合）",
+      "status": "確認済み",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "川宝麻辣烫3号店",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市大和町大字尼寺3152番地1",
+      "genres": [
+        "中華料理",
+        "麻辣湯"
+      ],
+      "recommended": [
+        "麻辣湯",
+        "具材を選ぶ量り売りスープ"
+      ],
+      "hours": "11:00〜22:00（L.O.21:30との報道）",
+      "phone": "0952-38-2259",
+      "verification_note": "2026年11月開店の報道。住所番地は添付資料、定休日・駐車場未確認。",
+      "source": "添付 saga_city_spots.xlsx・https://saga.keizai.biz/headline/2432/（2026-12-30ウェブ照合）",
+      "status": "要再調査",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "川宝麻辣燙 佐賀本店",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市本庄町大字本庄195-16 本庄ビル1F",
+      "genres": [
+        "中華料理",
+        "麻辣湯"
+      ],
+      "recommended": [
+        "麻辣湯"
+      ],
+      "hours": "11:00〜22:00",
+      "phone": "0952-38-2939",
+      "parking": "ありとの口コミ",
+      "verification_note": "3号店とは別店舗。予約不可との掲載。定休日未確認。",
+      "source": "添付 saga_city_spots.xlsx・https://tabelog.com/saga/A4101/A410101/41008624/ ; https://saga.keizai.biz/headline/2432/（2026-12-30ウェブ照合）",
+      "status": "要再調査",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "佐賀牛レストラン 季楽 本店",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市大財3丁目9-16",
+      "genres": [
+        "佐賀牛",
+        "ステーキ",
+        "鉄板焼き"
+      ],
+      "recommended": [
+        "佐賀牛ステーキ",
+        "せいろ蒸し",
+        "焼きしゃぶ"
+      ],
+      "hours": "11:00〜15:00（L.O.14:00）／17:00〜22:00（L.O.21:00）",
+      "closed": "第2水曜",
+      "phone": "0952-28-4132",
+      "parking": "70台（公式掲載）",
+      "official_site": "https://kira.saga-ja.jp/honten/",
+      "verification_note": "公式・市観光協会で照合。駐車台数は公式を優先（観光協会30台）。",
+      "source": "添付 saga_city_spots.xlsx・https://kira.saga-ja.jp/honten/index ; https://www.sagabai.com/main/?cont=kanko&fid=429（2026-12-30ウェブ照合）",
+      "status": "確認済み",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "駅前ワイン食堂 BIBI",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市駅南本町6-7 内田ビル1F",
+      "genres": [
+        "洋食",
+        "居酒屋",
+        "イタリアン"
+      ],
+      "recommended": [
+        "肉料理",
+        "パスタ",
+        "ピザ"
+      ],
+      "hours": "添付：火〜金17:00〜23:30／土日15:00〜23:30",
+      "closed": "月・その他不定休（日曜休業の場合あり）",
+      "phone": "0952-20-0819",
+      "verification_note": "地域情報サイトでは土曜15:00〜翌0:00と異なる。営業時間要確認。カウンター6席・テーブル38席との掲載。",
+      "source": "添付 saga_city_spots.xlsx・https://www.saga-machi.jp/shop/detail/2（2026-12-30ウェブ照合）",
+      "status": "要再調査",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "酒と飯 豆たん",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市駅前中央1丁目3-56",
+      "genres": [
+        "居酒屋",
+        "和食",
+        "定食"
+      ],
+      "recommended": [
+        "煮串",
+        "つくね",
+        "佐賀牛料理",
+        "地魚の刺身"
+      ],
+      "hours": "公式：11:30〜13:30／17:00〜24:00（土曜17:00〜23:00）",
+      "phone": "0952-37-3381",
+      "official_site": "https://batten2017.com/brand/mametan/",
+      "verification_note": "公式と食べログで夜の閉店時刻に差あり。日曜・ランチ営業日は要確認。予約可。",
+      "source": "添付 saga_city_spots.xlsx・https://batten2017.com/brand/mametan/ ; https://tabelog.com/saga/A4101/A410101/41006933/（2026-12-30ウェブ照合）",
+      "status": "要再調査",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "駅前ラーメン ビッグワン",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市駅前中央1-13-16",
+      "genres": [
+        "ラーメン"
+      ],
+      "recommended": [
+        "ラーメン",
+        "野菜ラーメン"
+      ],
+      "hours": "月〜土11:00〜15:00／19:00〜22:00（添付資料、通し営業の別掲載あり）",
+      "closed": "日（祝日等は要確認）",
+      "phone": "0952-30-8212",
+      "parking": "なし",
+      "verification_note": "佐賀駅北口徒歩1分。予約不可との掲載。夜営業時間要確認。",
+      "source": "添付 saga_city_spots.xlsx・https://tabelog.com/saga/A4101/A410101/41000247/（2026-12-30ウェブ照合）",
+      "status": "要再調査",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "お食事処 丸徳",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市川副町大字小々森124-5",
+      "genres": [
+        "定食",
+        "うどん・そば",
+        "ちゃんぽん"
+      ],
+      "recommended": [
+        "かつ丼",
+        "ちゃんぽん",
+        "うどん"
+      ],
+      "hours": "月〜水・土日11:00〜20:30（L.O.20:00）／木金11:00〜15:30（L.O.15:00）",
+      "closed": "不定休の別掲載あり・要確認",
+      "phone": "0952-45-6860",
+      "parking": "40台（添付資料）",
+      "official_site": "https://marutoku1977.base.shop/",
+      "verification_note": "公式通販と市内飲食店情報で照合。定休日・祝日は要確認。",
+      "source": "添付 saga_city_spots.xlsx・https://www.sagashi-insyoku.com/restaurants/oshokujidokoro_marutoku ; https://marutoku1977.base.shop/about（2026-12-30ウェブ照合）",
+      "status": "要再調査",
+      "visit_status": "未訪問"
+    },
+    {
+      "name": "横尾商店",
+      "city": "佐賀市",
+      "address": "佐賀県佐賀市大和町大字東山田2044-11",
+      "genres": [
+        "定食",
+        "居酒屋"
+      ],
+      "recommended": [
+        "日替わり定食",
+        "刺身定食",
+        "唐揚げ定食"
+      ],
+      "hours": "月〜木11:00〜14:00（定食）／金土18:00〜23:00（居酒屋・終了時刻は添付）",
+      "closed": "日",
+      "phone": "0952-62-0367",
+      "parking": "6台（2名以上は相乗り推奨）",
+      "verification_note": "地域記事で住所・定食営業を確認。",
+      "source": "添付 saga_city_spots.xlsx・https://editors-saga.jp/editors/saga_oisii/20260323_3016.html（2026-12-30ウェブ照合）",
+      "status": "確認済み",
+      "visit_status": "未訪問"
+    }
+  ]
+}
