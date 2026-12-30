@@ -3,19 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#9e3f1c">
+  <meta name="theme-color" content="#25483f">
   <meta name="description" content="佐賀県内のグルメ候補を、確認済み情報から検索・比較できる店舗ガイドです。">
   <meta property="og:title" content="佐賀グルメガイド">
   <meta property="og:description" content="佐賀の気になるお店を地域・ジャンルから探せます。">
   <title>佐賀グルメガイド</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261230b">
 </head>
 <body>
   <header class="hero">
     <div class="hero-inner">
-      <p class="eyebrow">SAGA GOURMET GUIDE</p>
-      <h1>佐賀グルメガイド</h1>
-      <p class="lead">TikTokなどで見つけた佐賀県内のお店を調査し、住所・営業時間・おすすめ料理をまとめました。実際に訪問したお店は「攻略済み」として記録しています。</p>
+      <div class="hero-kicker"><span>旅と食の小さな案内帖</span><span>KYUSHU / SAGA</span></div>
+      <p class="eyebrow">SAGA · FOOD &amp; DAYS</p>
+      <h1>佐賀、<br class="mobile-break">おいしい時間。</h1>
+      <p class="guide-name">佐賀グルメガイド</p>
+      <p class="lead">朝の一杯から、夜のごちそうまで。<br>次の休日に訪れたい、お気に入りのお店を探そう。</p>
       <div class="stats" aria-label="掲載状況">
         <div class="stat"><strong id="totalStat">—</strong><span>掲載データ</span></div>
         <div class="stat"><strong id="verifiedStat">—</strong><span>確認済み</span></div>
@@ -34,9 +36,15 @@
   </div>
 
   <main class="shell">
+    <section class="purpose-section" aria-labelledby="purposeTitle">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR MOMENT</p><h2 id="purposeTitle">今日は、どんな気分？</h2></div><button id="purposeReset" class="text-button" type="button">すべて表示</button></div>
+      <nav id="purposes" class="purpose-grid" aria-label="利用目的"></nav>
+      <p class="purpose-help">掲載情報から分類した目安です。営業日・朝食メニューなどは来店前にご確認ください。</p>
+    </section>
+    <div class="genre-label">料理ジャンルで絞り込む</div>
     <nav id="chips" class="chips" aria-label="ジャンル"></nav>
     <div class="results-head">
-      <div><p class="eyebrow" style="color:#9e3f1c">RESTAURANTS</p><h2>お店を探す</h2></div>
+      <div><p class="eyebrow" style="color:var(--brand)">RESTAURANTS</p><h2>お店を探す</h2></div>
       <p id="resultCount">読み込み中…</p>
     </div>
     <section id="list" class="grid" aria-live="polite"><div class="loading">店舗データを読み込んでいます…</div></section>
@@ -48,6 +56,6 @@
     <strong>佐賀グルメガイド</strong><br>
     営業時間・定休日・価格などは変更される場合があります。訪問前に公式情報または店舗へご確認ください。
   </footer>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=20261230b" defer></script>
 </body>
 </html>
